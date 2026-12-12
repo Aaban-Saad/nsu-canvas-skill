@@ -18,7 +18,7 @@ Every deadline question also checks course **announcements**, because NSU instru
 
 ## Install
 
-1. Download **`nsu-canvas.zip`** from the [latest release](../../releases/latest). Don't unzip it.
+1. Download **[`nsu-canvas.zip`](https://github.com/Aaban-Saad/nsu-canvas-skill/raw/main/nsu-canvas.zip)**. Don't unzip it.
 2. In Claude, open the Skills section of your settings and upload `nsu-canvas.zip`.
 3. In the Claude desktop app, ask: **"any upcoming quizzes?"**
 4. The first time, Claude opens Canvas in its built-in browser. Sign in there with your NSU Google account when asked. You only need to do this once, until the session expires.
@@ -50,7 +50,8 @@ Edit `nsu-canvas/SKILL.md`: replace `northsouth.instructure.com` with your schoo
 
 ```
 nsu-canvas/
-  SKILL.md   the skill Claude follows
+  SKILL.md        the skill Claude follows
+nsu-canvas.zip    the same folder, zipped and ready to upload
 ```
 
 ## License
